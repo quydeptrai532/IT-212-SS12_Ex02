@@ -1,0 +1,33 @@
+FILE 01: CHUỖI PROMPT (PROMPT CHAINING) - THIẾT KẾ TÀI LIỆU SRS EKYC
+
+--- PROMPT 1: Khởi tạo Cấu trúc SRS theo chuẩn IEEE 830-1998 ---
+Hãy đóng vai một System Architect và Senior Business Analyst có kinh nghiệm chuyên sâu trong mảng FinTech. Dựa trên kết quả phân tích nghiệp vụ eKYC ở Bài tập 1, hãy xây dựng tài liệu Đặc tả Yêu cầu Phần mềm (Software Requirements Specification - SRS) chính thức cho hệ thống eKYC của ABC Bank. Mục tiêu của hệ thống là đạt mức 'Zero manual operation'.
+
+Tài liệu cần cấu trúc chính xác theo các phần sau:
+Phần 1: Introduction (Giới thiệu chung)
+- Purpose (Mục đích tài liệu).
+- Scope (Phạm vi hệ thống eKYC).
+- Definitions, Acronyms (Định nghĩa các thuật ngữ: eKYC, OCR, Liveness Check, Face Matching, CIF, AML).
+
+Phần 2: Overall Description (Mô tả tổng quan)
+- Product Perspective (Góc nhìn sản phẩm, mối quan hệ giữa các phân hệ).
+- User Classes and Characteristics (Đặc điểm các nhóm người dùng/tác nhân).
+- Constraints (Các giới hạn về luật pháp như Nghị định 13/2023/NĐ-CP và công nghệ).
+
+Phần 3: Specific Functional Requirements (Yêu cầu chức năng chi tiết)
+Chi tiết hóa hành vi và quy tắc hệ thống cho 4 module bắt buộc:
+- Module 1: Đăng ký tài khoản và xác thực số điện thoại.
+- Module 2: Upload & Đọc CCCD (OCR).
+- Module 3: Xác thực khuôn mặt (Liveness Check).
+- Module 4: Kích hoạt tài khoản trực tuyến (Tích hợp Core Banking).
+
+Phần 4: Non-Functional Requirements (Yêu cầu phi chức năng)
+- Security (Bảo mật dữ liệu cá nhân).
+- Performance (Thời gian phản hồi API).
+- Availability (Tính sẵn sàng của hệ thống).
+
+Hãy viết nội dung thật chi tiết, sử dụng thuật ngữ chuyên ngành kỹ thuật phần mềm.
+
+--- PROMPT 2: Tích hợp Sơ đồ UML (Mã nguồn Mermaid) ---
+Tuyệt vời. Để hoàn thiện tài liệu SRS trên và giúp đội ngũ Developers/QA có cái nhìn trực quan, hãy bổ sung thêm Phần 5: Visual Diagram. 
+Trong phần này, hãy sinh mã nguồn Mermaid (usecaseDiagram) mô tả chi tiết ranh giới hệ thống, các tác nhân (Khách hàng, eKYC Engine, Core Banking) và các mối quan hệ tương tác với 4 module chức năng chính đã mô tả ở Phần 3.
